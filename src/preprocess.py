@@ -10,7 +10,6 @@ selected_columns = [
     "pl_orbper",
     "pl_rade",
     "pl_bmasse",
-    "pl_insol",
     "pl_orbeccen",
     "pl_eqt"
 ]
