@@ -64,16 +64,16 @@ def surface_condition(temp):
 def habitability(temp):
 
     if 273 <= temp <= 330:
-        return "Temperature falls within the conventional terrestrial habitable range."
+        return " Temperature falls within the conventional terrestrial habitable range."
 
     elif 240 <= temp < 273:
-        return "Below Earth's freezing point. Habitability depends strongly on atmospheric greenhouse effects."
+        return " Below Earth's freezing point. Habitability depends strongly on atmospheric greenhouse effects."
 
     elif 330 < temp <= 380:
-        return "Above Earth's average habitable range. Extreme greenhouse conditions are expected."
+        return " Above Earth's average habitable range. Extreme greenhouse conditions are expected."
 
     else:
-        return "Surface temperature is unlikely to support Earth-like life."
+        return " Surface temperature is unlikely to support Earth-like life."
 
 
 # ==========================================================
@@ -227,30 +227,33 @@ def atmospheric_analysis(temp):
     if temp > 1800:
 
         remarks.append("Water cannot remain stable in liquid form under equilibrium conditions.")
-
         remarks.append("Silicate materials may partially vaporize in the upper atmosphere.")
-
         remarks.append("Extreme stellar irradiation is expected to dominate atmospheric chemistry.")
+        remarks.append("Atmospheric escape processes are likely to be significant.")
 
     elif temp > 1200:
 
         remarks.append("High atmospheric temperatures favour molecular dissociation.")
-
-        remarks.append("Thermal circulation is expected to be extremely vigorous.")
+        remarks.append("Intense stellar heating may substantially alter atmospheric composition.")
+        remarks.append("Atmospheric escape may gradually deplete volatile compounds.")
 
     elif temp > 500:
 
         remarks.append("Surface water is unlikely to remain stable.")
-
-        remarks.append("Atmospheric greenhouse effects may become significant.")
+        remarks.append("Greenhouse warming may significantly influence atmospheric temperatures.")
+        remarks.append("Atmospheric composition would strongly influence surface conditions.")
 
     elif temp > 273:
 
-        remarks.append("Temperatures may permit transient liquid water under favourable atmospheric conditions.")
+        remarks.append("Equilibrium temperatures may permit liquid water under favourable atmospheric conditions.")
+        remarks.append("Atmospheric composition cannot be reliably inferred from equilibrium temperature alone.")
+        remarks.append("Follow-up spectroscopic observations would be required for atmospheric characterization.")
 
     else:
 
         remarks.append("Low equilibrium temperatures favour ice formation.")
+        remarks.append("A stable atmosphere, if present, may support volatile ice deposition.")
+        remarks.append("Atmospheric composition cannot be reliably inferred from equilibrium temperature alone.")
 
     return remarks
 
